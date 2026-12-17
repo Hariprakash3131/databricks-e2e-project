@@ -1,0 +1,6 @@
+restaurant_id,name,city,country,address,opening_date,phone
+REST-001,Spice Route Corniche,Abu Dhabi,UAE,"Corniche Road West, Abu Dhabi",2019-03-15,+971 58 214 1409
+REST-002,Spice Route Khalifa,Abu Dhabi,UAE,"Khalifa City A, Abu Dhabi",2021-07-01,+971 58 381 5012
+REST-003,Spice Route Marina,Dubai,UAE,"Dubai Marina Walk, Dubai",2018-11-20,+971 52 242 2679
+REST-004,Spice Route Karama,Dubai,UAE,"Al Karama, Dubai",2020-02-10,+971 58 858 9935
+REST-005,Spice Route Al Majaz,Sharjah,UAE,"Al Majaz Waterfront, Sharjah",2022-09-05,+971 50 704 7912

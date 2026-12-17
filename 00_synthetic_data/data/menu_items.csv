@@ -1,0 +1,146 @@
+restaurant_id,item_id,name,category,price,ingredients,is_vegetarian,spice_level
+REST-001,ITEM-001,Samosa (2 pcs),Starters,15.08,"potato, peas, pastry, spices",1,1
+REST-001,ITEM-002,Onion Bhaji,Starters,16.65,"onion, gram flour, chilli",1,1
+REST-001,ITEM-003,Paneer Tikka,Starters,34.27,"paneer, yoghurt, peppers, spices",1,2
+REST-001,ITEM-004,Chicken 65,Starters,36.02,"chicken, curry leaves, chilli",0,3
+REST-001,ITEM-005,Tandoori Chicken (half),Tandoor,43.28,"chicken, yoghurt, tandoori masala",0,2
+REST-001,ITEM-006,Chicken Tikka,Tandoor,41.65,"chicken, yoghurt, spices",0,2
+REST-001,ITEM-007,Seekh Kebab,Tandoor,40.27,"minced lamb, onion, spices",0,2
+REST-001,ITEM-008,Fish Tikka,Tandoor,47.51,"hammour, yoghurt, ajwain",0,2
+REST-001,ITEM-009,Butter Chicken,Mains,48.35,"chicken, tomato, butter, cream",0,1
+REST-001,ITEM-011,Lamb Rogan Josh,Mains,54.22,"lamb, kashmiri chilli, yoghurt",0,2
+REST-001,ITEM-013,Prawn Masala,Mains,62.6,"prawns, onion, tomato, spices",0,2
+REST-001,ITEM-014,Kerala Fish Curry,Mains,51.83,"fish, coconut, kokum",0,2
+REST-001,ITEM-015,Palak Paneer,Mains,38.0,"spinach, paneer, garlic",1,1
+REST-001,ITEM-018,Vegetable Kurma,Mains,28.71,"mixed vegetables, coconut, cashew",1,1
+REST-001,ITEM-019,Chicken Biryani,Biryani,41.34,"basmati rice, chicken, saffron",0,2
+REST-001,ITEM-021,Vegetable Biryani,Biryani,33.78,"basmati rice, vegetables, saffron",1,1
+REST-001,ITEM-023,Masala Dosa,South Indian,21.16,"rice batter, potato masala",1,1
+REST-001,ITEM-024,Idli Sambar (3 pcs),South Indian,17.73,"rice cakes, lentil sambar",1,1
+REST-001,ITEM-025,Medu Vada (2 pcs),South Indian,15.44,"urad dal, curry leaves",1,1
+REST-001,ITEM-026,Butter Naan,Breads,7.93,"flour, butter",1,0
+REST-001,ITEM-027,Garlic Naan,Breads,10.45,"flour, garlic, butter",1,0
+REST-001,ITEM-028,Tandoori Roti,Breads,6.03,whole wheat flour,1,0
+REST-001,ITEM-030,Jeera Rice,Rice,16.09,"basmati rice, cumin",1,0
+REST-001,ITEM-033,Rasmalai,Desserts,17.67,"paneer, milk, saffron",1,0
+REST-001,ITEM-034,Kulfi,Desserts,14.85,"milk, pistachio, cardamom",1,0
+REST-001,ITEM-036,Mango Lassi,Beverages,16.36,"mango, yoghurt",1,0
+REST-001,ITEM-037,Masala Chai,Beverages,8.38,"tea, milk, spices",1,0
+REST-001,ITEM-038,Fresh Lime Soda,Beverages,12.5,"lime, soda",1,0
+REST-001,ITEM-039,Filter Coffee,Beverages,9.76,"coffee, milk",1,0
+REST-002,ITEM-002,Onion Bhaji,Starters,16.49,"onion, gram flour, chilli",1,1
+REST-002,ITEM-003,Paneer Tikka,Starters,33.99,"paneer, yoghurt, peppers, spices",1,2
+REST-002,ITEM-004,Chicken 65,Starters,34.49,"chicken, curry leaves, chilli",0,3
+REST-002,ITEM-005,Tandoori Chicken (half),Tandoor,43.58,"chicken, yoghurt, tandoori masala",0,2
+REST-002,ITEM-007,Seekh Kebab,Tandoor,40.17,"minced lamb, onion, spices",0,2
+REST-002,ITEM-009,Butter Chicken,Mains,49.48,"chicken, tomato, butter, cream",0,1
+REST-002,ITEM-011,Lamb Rogan Josh,Mains,50.48,"lamb, kashmiri chilli, yoghurt",0,2
+REST-002,ITEM-012,Mutton Pepper Fry,Mains,55.3,"mutton, black pepper, curry leaves",0,3
+REST-002,ITEM-013,Prawn Masala,Mains,61.68,"prawns, onion, tomato, spices",0,2
+REST-002,ITEM-015,Palak Paneer,Mains,38.85,"spinach, paneer, garlic",1,1
+REST-002,ITEM-016,Dal Makhani,Mains,29.19,"black lentils, butter, cream",1,0
+REST-002,ITEM-018,Vegetable Kurma,Mains,29.22,"mixed vegetables, coconut, cashew",1,1
+REST-002,ITEM-019,Chicken Biryani,Biryani,44.19,"basmati rice, chicken, saffron",0,2
+REST-002,ITEM-020,Mutton Biryani,Biryani,54.05,"basmati rice, mutton, saffron",0,2
+REST-002,ITEM-021,Vegetable Biryani,Biryani,34.26,"basmati rice, vegetables, saffron",1,1
+REST-002,ITEM-024,Idli Sambar (3 pcs),South Indian,18.71,"rice cakes, lentil sambar",1,1
+REST-002,ITEM-025,Medu Vada (2 pcs),South Indian,16.32,"urad dal, curry leaves",1,1
+REST-002,ITEM-026,Butter Naan,Breads,7.9,"flour, butter",1,0
+REST-002,ITEM-027,Garlic Naan,Breads,10.33,"flour, garlic, butter",1,0
+REST-002,ITEM-028,Tandoori Roti,Breads,6.55,whole wheat flour,1,0
+REST-002,ITEM-029,Malabar Parotta,Breads,8.42,"flour, ghee",1,0
+REST-002,ITEM-030,Jeera Rice,Rice,15.47,"basmati rice, cumin",1,0
+REST-002,ITEM-031,Steamed Rice,Rice,12.99,basmati rice,1,0
+REST-002,ITEM-032,Gulab Jamun (2 pcs),Desserts,14.88,"milk solids, sugar syrup",1,0
+REST-002,ITEM-033,Rasmalai,Desserts,19.18,"paneer, milk, saffron",1,0
+REST-002,ITEM-035,Gajar Halwa,Desserts,16.02,"carrot, milk, ghee",1,0
+REST-002,ITEM-037,Masala Chai,Beverages,7.95,"tea, milk, spices",1,0
+REST-002,ITEM-039,Filter Coffee,Beverages,9.74,"coffee, milk",1,0
+REST-002,ITEM-040,Salted Lassi,Beverages,11.41,"yoghurt, salt, cumin",1,0
+REST-003,ITEM-001,Samosa (2 pcs),Starters,14.84,"potato, peas, pastry, spices",1,1
+REST-003,ITEM-002,Onion Bhaji,Starters,17.16,"onion, gram flour, chilli",1,1
+REST-003,ITEM-004,Chicken 65,Starters,37.29,"chicken, curry leaves, chilli",0,3
+REST-003,ITEM-006,Chicken Tikka,Tandoor,39.14,"chicken, yoghurt, spices",0,2
+REST-003,ITEM-007,Seekh Kebab,Tandoor,38.75,"minced lamb, onion, spices",0,2
+REST-003,ITEM-008,Fish Tikka,Tandoor,48.25,"hammour, yoghurt, ajwain",0,2
+REST-003,ITEM-010,Chicken Chettinad,Mains,48.05,"chicken, pepper, coconut, spices",0,3
+REST-003,ITEM-011,Lamb Rogan Josh,Mains,50.69,"lamb, kashmiri chilli, yoghurt",0,2
+REST-003,ITEM-012,Mutton Pepper Fry,Mains,55.57,"mutton, black pepper, curry leaves",0,3
+REST-003,ITEM-013,Prawn Masala,Mains,60.38,"prawns, onion, tomato, spices",0,2
+REST-003,ITEM-016,Dal Makhani,Mains,32.84,"black lentils, butter, cream",1,0
+REST-003,ITEM-017,Chana Masala,Mains,30.5,"chickpeas, onion, tomato",1,1
+REST-003,ITEM-018,Vegetable Kurma,Mains,31.9,"mixed vegetables, coconut, cashew",1,1
+REST-003,ITEM-020,Mutton Biryani,Biryani,54.78,"basmati rice, mutton, saffron",0,2
+REST-003,ITEM-022,Prawn Biryani,Biryani,59.19,"basmati rice, prawns, spices",0,2
+REST-003,ITEM-024,Idli Sambar (3 pcs),South Indian,18.18,"rice cakes, lentil sambar",1,1
+REST-003,ITEM-025,Medu Vada (2 pcs),South Indian,16.81,"urad dal, curry leaves",1,1
+REST-003,ITEM-027,Garlic Naan,Breads,10.06,"flour, garlic, butter",1,0
+REST-003,ITEM-028,Tandoori Roti,Breads,6.51,whole wheat flour,1,0
+REST-003,ITEM-030,Jeera Rice,Rice,16.28,"basmati rice, cumin",1,0
+REST-003,ITEM-031,Steamed Rice,Rice,11.85,basmati rice,1,0
+REST-003,ITEM-032,Gulab Jamun (2 pcs),Desserts,13.43,"milk solids, sugar syrup",1,0
+REST-003,ITEM-033,Rasmalai,Desserts,17.16,"paneer, milk, saffron",1,0
+REST-003,ITEM-034,Kulfi,Desserts,15.5,"milk, pistachio, cardamom",1,0
+REST-003,ITEM-035,Gajar Halwa,Desserts,16.61,"carrot, milk, ghee",1,0
+REST-003,ITEM-037,Masala Chai,Beverages,7.61,"tea, milk, spices",1,0
+REST-003,ITEM-038,Fresh Lime Soda,Beverages,12.67,"lime, soda",1,0
+REST-003,ITEM-039,Filter Coffee,Beverages,9.59,"coffee, milk",1,0
+REST-003,ITEM-040,Salted Lassi,Beverages,11.52,"yoghurt, salt, cumin",1,0
+REST-004,ITEM-001,Samosa (2 pcs),Starters,14.71,"potato, peas, pastry, spices",1,1
+REST-004,ITEM-003,Paneer Tikka,Starters,35.12,"paneer, yoghurt, peppers, spices",1,2
+REST-004,ITEM-004,Chicken 65,Starters,32.8,"chicken, curry leaves, chilli",0,3
+REST-004,ITEM-005,Tandoori Chicken (half),Tandoor,42.44,"chicken, yoghurt, tandoori masala",0,2
+REST-004,ITEM-007,Seekh Kebab,Tandoor,40.04,"minced lamb, onion, spices",0,2
+REST-004,ITEM-008,Fish Tikka,Tandoor,49.65,"hammour, yoghurt, ajwain",0,2
+REST-004,ITEM-009,Butter Chicken,Mains,44.43,"chicken, tomato, butter, cream",0,1
+REST-004,ITEM-012,Mutton Pepper Fry,Mains,52.84,"mutton, black pepper, curry leaves",0,3
+REST-004,ITEM-014,Kerala Fish Curry,Mains,50.86,"fish, coconut, kokum",0,2
+REST-004,ITEM-016,Dal Makhani,Mains,30.4,"black lentils, butter, cream",1,0
+REST-004,ITEM-017,Chana Masala,Mains,27.77,"chickpeas, onion, tomato",1,1
+REST-004,ITEM-018,Vegetable Kurma,Mains,29.62,"mixed vegetables, coconut, cashew",1,1
+REST-004,ITEM-019,Chicken Biryani,Biryani,45.72,"basmati rice, chicken, saffron",0,2
+REST-004,ITEM-021,Vegetable Biryani,Biryani,34.56,"basmati rice, vegetables, saffron",1,1
+REST-004,ITEM-022,Prawn Biryani,Biryani,60.44,"basmati rice, prawns, spices",0,2
+REST-004,ITEM-023,Masala Dosa,South Indian,22.72,"rice batter, potato masala",1,1
+REST-004,ITEM-024,Idli Sambar (3 pcs),South Indian,17.24,"rice cakes, lentil sambar",1,1
+REST-004,ITEM-025,Medu Vada (2 pcs),South Indian,17.6,"urad dal, curry leaves",1,1
+REST-004,ITEM-026,Butter Naan,Breads,8.6,"flour, butter",1,0
+REST-004,ITEM-027,Garlic Naan,Breads,10.95,"flour, garlic, butter",1,0
+REST-004,ITEM-028,Tandoori Roti,Breads,6.53,whole wheat flour,1,0
+REST-004,ITEM-029,Malabar Parotta,Breads,8.62,"flour, ghee",1,0
+REST-004,ITEM-030,Jeera Rice,Rice,15.6,"basmati rice, cumin",1,0
+REST-004,ITEM-031,Steamed Rice,Rice,12.27,basmati rice,1,0
+REST-004,ITEM-032,Gulab Jamun (2 pcs),Desserts,13.75,"milk solids, sugar syrup",1,0
+REST-004,ITEM-033,Rasmalai,Desserts,18.18,"paneer, milk, saffron",1,0
+REST-004,ITEM-035,Gajar Halwa,Desserts,15.34,"carrot, milk, ghee",1,0
+REST-004,ITEM-036,Mango Lassi,Beverages,15.1,"mango, yoghurt",1,0
+REST-004,ITEM-037,Masala Chai,Beverages,8.78,"tea, milk, spices",1,0
+REST-005,ITEM-002,Onion Bhaji,Starters,16.63,"onion, gram flour, chilli",1,1
+REST-005,ITEM-003,Paneer Tikka,Starters,33.64,"paneer, yoghurt, peppers, spices",1,2
+REST-005,ITEM-006,Chicken Tikka,Tandoor,37.44,"chicken, yoghurt, spices",0,2
+REST-005,ITEM-007,Seekh Kebab,Tandoor,38.72,"minced lamb, onion, spices",0,2
+REST-005,ITEM-009,Butter Chicken,Mains,48.76,"chicken, tomato, butter, cream",0,1
+REST-005,ITEM-010,Chicken Chettinad,Mains,43.43,"chicken, pepper, coconut, spices",0,3
+REST-005,ITEM-011,Lamb Rogan Josh,Mains,54.04,"lamb, kashmiri chilli, yoghurt",0,2
+REST-005,ITEM-013,Prawn Masala,Mains,60.49,"prawns, onion, tomato, spices",0,2
+REST-005,ITEM-014,Kerala Fish Curry,Mains,50.64,"fish, coconut, kokum",0,2
+REST-005,ITEM-016,Dal Makhani,Mains,31.13,"black lentils, butter, cream",1,0
+REST-005,ITEM-017,Chana Masala,Mains,28.8,"chickpeas, onion, tomato",1,1
+REST-005,ITEM-018,Vegetable Kurma,Mains,32.71,"mixed vegetables, coconut, cashew",1,1
+REST-005,ITEM-019,Chicken Biryani,Biryani,41.19,"basmati rice, chicken, saffron",0,2
+REST-005,ITEM-020,Mutton Biryani,Biryani,54.99,"basmati rice, mutton, saffron",0,2
+REST-005,ITEM-021,Vegetable Biryani,Biryani,33.52,"basmati rice, vegetables, saffron",1,1
+REST-005,ITEM-022,Prawn Biryani,Biryani,56.52,"basmati rice, prawns, spices",0,2
+REST-005,ITEM-023,Masala Dosa,South Indian,23.12,"rice batter, potato masala",1,1
+REST-005,ITEM-024,Idli Sambar (3 pcs),South Indian,17.91,"rice cakes, lentil sambar",1,1
+REST-005,ITEM-026,Butter Naan,Breads,7.98,"flour, butter",1,0
+REST-005,ITEM-028,Tandoori Roti,Breads,6.38,whole wheat flour,1,0
+REST-005,ITEM-029,Malabar Parotta,Breads,7.69,"flour, ghee",1,0
+REST-005,ITEM-030,Jeera Rice,Rice,16.3,"basmati rice, cumin",1,0
+REST-005,ITEM-032,Gulab Jamun (2 pcs),Desserts,15.4,"milk solids, sugar syrup",1,0
+REST-005,ITEM-035,Gajar Halwa,Desserts,17.59,"carrot, milk, ghee",1,0
+REST-005,ITEM-036,Mango Lassi,Beverages,14.41,"mango, yoghurt",1,0
+REST-005,ITEM-037,Masala Chai,Beverages,7.86,"tea, milk, spices",1,0
+REST-005,ITEM-038,Fresh Lime Soda,Beverages,11.88,"lime, soda",1,0
+REST-005,ITEM-039,Filter Coffee,Beverages,10.9,"coffee, milk",1,0
+REST-005,ITEM-040,Salted Lassi,Beverages,12.99,"yoghurt, salt, cumin",1,0

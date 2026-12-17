@@ -1,0 +1,79 @@
+review_id,order_id,customer_id,restaurant_id,review_text,rating,review_timestamp
+REV-00001,ORD-000025,CUST-10407,REST-002,The Seekh Kebab arrived cold and the delivery was over an hour late.,1,2026-06-19 05:56:31
+REV-00002,ORD-000135,CUST-10121,REST-003,Quick delivery and the Seekh Kebab tasted just like home.,5,2026-06-22 00:21:07
+REV-00003,ORD-000230,CUST-10142,REST-002,"Best Medu Vada (2 pcs) in the city, hands down.",4,2026-06-24 05:23:44
+REV-00004,ORD-000238,CUST-10171,REST-003,The Chana Masala was outstanding and the staff were very friendly.,5,2026-06-24 06:50:03
+REV-00005,ORD-000273,CUST-10439,REST-003,The Lamb Rogan Josh was too oily and tasted stale. Disappointed.,1,2026-06-25 04:33:41
+REV-00006,ORD-000493,CUST-10311,REST-004,Overpriced. The Tandoori Chicken (half) was bland and the portion was tiny.,2,2026-06-29 16:39:13
+REV-00007,ORD-000614,CUST-10334,REST-005,Quick delivery and the Masala Dosa tasted just like home.,5,2026-07-03 13:04:43
+REV-00008,ORD-000630,CUST-10302,REST-001,"Good Masala Dosa, though it could have been a little spicier.",3,2026-07-02 20:48:01
+REV-00009,ORD-000671,CUST-10242,REST-004,Loved the Rasmalai. Full of flavour and arrived hot. Will order again!,5,2026-07-03 16:51:24
+REV-00010,ORD-000707,CUST-10337,REST-002,Quick delivery and the Garlic Naan tasted just like home.,5,2026-07-05 02:13:38
+REV-00011,ORD-000777,CUST-10076,REST-005,Quick delivery and the Butter Naan tasted just like home.,5,2026-07-06 00:56:27
+REV-00012,ORD-001077,CUST-10240,REST-004,Very small portion of Mutton Pepper Fry for the price. Not worth it.,2,2026-07-13 01:55:40
+REV-00013,ORD-001234,CUST-10320,REST-004,"Best Tandoori Roti in the city, hands down.",5,2026-07-15 22:22:19
+REV-00014,ORD-001525,CUST-10051,REST-004,Quick delivery and the Gulab Jamun (2 pcs) tasted just like home.,5,2026-07-23 22:26:43
+REV-00015,ORD-001585,CUST-10004,REST-003,Decent food but a bit pricey for the portion size of the Kulfi.,3,2026-07-24 02:07:11
+REV-00016,ORD-001589,CUST-10259,REST-005,"Best Tandoori Roti in the city, hands down.",5,2026-07-24 13:57:20
+REV-00017,ORD-001865,CUST-10261,REST-005,Great value for money. Generous portions and the Chicken Chettinad was perfect.,4,2026-07-30 02:45:09
+REV-00018,ORD-001908,CUST-10153,REST-004,Overpriced. The Fish Tikka was bland and the portion was tiny.,1,2026-07-31 05:39:02
+REV-00019,ORD-001918,CUST-10418,REST-003,Loved the Dal Makhani. Full of flavour and arrived hot. Will order again!,4,2026-08-01 19:17:29
+REV-00020,ORD-002290,CUST-10021,REST-001,Very small portion of Paneer Tikka for the price. Not worth it.,1,2026-08-10 08:17:45
+REV-00021,ORD-002309,CUST-10101,REST-003,The Chicken 65 was too oily and tasted stale. Disappointed.,1,2026-08-10 11:47:48
+REV-00022,ORD-002358,CUST-10151,REST-001,Loved the Prawn Masala. Full of flavour and arrived hot. Will order again!,4,2026-08-10 22:42:34
+REV-00023,ORD-002557,CUST-10304,REST-003,Very small portion of Jeera Rice for the price. Not worth it.,1,2026-08-16 18:35:27
+REV-00024,ORD-002674,CUST-10406,REST-004,The Samosa (2 pcs) arrived cold and the delivery was over an hour late.,2,2026-08-18 01:11:11
+REV-00025,ORD-002761,CUST-10404,REST-003,"The Fresh Lime Soda was okay, nothing special. Service was average.",3,2026-08-22 04:41:42
+REV-00026,ORD-002792,CUST-10314,REST-001,Decent food but a bit pricey for the portion size of the Seekh Kebab.,3,2026-08-22 11:11:18
+REV-00027,ORD-003072,CUST-10065,REST-004,"Best Vegetable Biryani in the city, hands down.",5,2026-08-28 10:27:33
+REV-00028,ORD-003091,CUST-10441,REST-001,"Best Vegetable Biryani in the city, hands down.",4,2026-08-29 07:03:11
+REV-00029,ORD-003176,CUST-10077,REST-002,Great value for money. Generous portions and the Tandoori Chicken (half) was perfect.,4,2026-08-31 06:00:15
+REV-00030,ORD-003211,CUST-10311,REST-002,The Dal Makhani was outstanding and the staff were very friendly.,4,2026-08-30 17:59:07
+REV-00031,ORD-003251,CUST-10059,REST-002,"Best Rasmalai in the city, hands down.",5,2026-09-01 08:24:54
+REV-00032,ORD-003276,CUST-10458,REST-002,Loved the Filter Coffee. Full of flavour and arrived hot. Will order again!,5,2026-09-01 17:51:01
+REV-00033,ORD-003354,CUST-10062,REST-005,Quick delivery and the Kerala Fish Curry tasted just like home.,4,2026-09-02 14:22:08
+REV-00034,ORD-003486,CUST-10443,REST-005,Quick delivery and the Mango Lassi tasted just like home.,5,2026-09-06 10:16:26
+REV-00035,ORD-003492,CUST-10362,REST-004,Great value for money. Generous portions and the Jeera Rice was perfect.,5,2026-09-06 10:49:16
+REV-00036,ORD-003505,CUST-10414,REST-004,The Chana Masala was outstanding and the staff were very friendly.,5,2026-09-07 00:45:59
+REV-00037,ORD-003817,CUST-10327,REST-005,Very small portion of Masala Dosa for the price. Not worth it.,2,2026-09-13 02:25:19
+REV-00038,ORD-003818,CUST-10325,REST-003,The Jeera Rice was outstanding and the staff were very friendly.,4,2026-09-12 21:39:33
+REV-00039,ORD-003863,CUST-10348,REST-003,Overpriced. The Mutton Biryani was bland and the portion was tiny.,2,2026-09-14 16:21:55
+REV-00040,ORD-003958,CUST-10246,REST-003,The Rasmalai was outstanding and the staff were very friendly.,4,2026-09-17 08:39:20
+REV-00041,ORD-003976,CUST-10114,REST-001,The Paneer Tikka was too oily and tasted stale. Disappointed.,2,2026-09-18 10:25:07
+REV-00042,ORD-004016,CUST-10059,REST-001,Great value for money. Generous portions and the Rasmalai was perfect.,5,2026-09-18 22:17:28
+REV-00043,ORD-004237,CUST-10466,REST-003,Very small portion of Vegetable Kurma for the price. Not worth it.,1,2026-09-22 22:58:22
+REV-00044,ORD-004432,CUST-10027,REST-003,The Onion Bhaji was outstanding and the staff were very friendly.,5,2026-09-29 07:50:06
+REV-00045,ORD-004548,CUST-10444,REST-005,The Masala Chai was too oily and tasted stale. Disappointed.,2,2026-10-02 15:58:42
+REV-00046,ORD-004587,CUST-10492,REST-001,Great value for money. Generous portions and the Seekh Kebab was perfect.,4,2026-10-02 00:18:36
+REV-00047,ORD-004626,CUST-10482,REST-005,"Good Fresh Lime Soda, though it could have been a little spicier.",3,2026-10-02 13:06:26
+REV-00048,ORD-004750,CUST-10433,REST-005,Great value for money. Generous portions and the Mango Lassi was perfect.,4,2026-10-05 19:28:06
+REV-00049,ORD-004903,CUST-10307,REST-001,Loved the Onion Bhaji. Full of flavour and arrived hot. Will order again!,5,2026-10-08 21:29:37
+REV-00050,ORD-004910,CUST-10117,REST-004,Order was wrong and the Vegetable Kurma was missing. Delivery guy was rude.,2,2026-10-09 13:07:58
+REV-00051,ORD-004958,CUST-10423,REST-002,Decent food but a bit pricey for the portion size of the Salted Lassi.,3,2026-10-10 01:30:48
+REV-00052,ORD-005179,CUST-10438,REST-001,"Best Vegetable Biryani in the city, hands down.",5,2026-10-15 10:09:45
+REV-00053,ORD-005323,CUST-10475,REST-001,Great value for money. Generous portions and the Rasmalai was perfect.,5,2026-10-18 05:48:26
+REV-00054,ORD-005531,CUST-10171,REST-003,The Chicken Tikka was outstanding and the staff were very friendly.,4,2026-10-23 16:13:14
+REV-00055,ORD-005596,CUST-10486,REST-004,"Good Jeera Rice, though it could have been a little spicier.",3,2026-10-25 14:02:43
+REV-00056,ORD-005685,CUST-10407,REST-005,Great value for money. Generous portions and the Malabar Parotta was perfect.,4,2026-10-26 21:57:21
+REV-00057,ORD-005729,CUST-10173,REST-005,The Gajar Halwa was outstanding and the staff were very friendly.,5,2026-10-27 12:18:53
+REV-00058,ORD-005758,CUST-10186,REST-003,Overpriced. The Jeera Rice was bland and the portion was tiny.,2,2026-10-28 04:35:38
+REV-00059,ORD-005765,CUST-10435,REST-001,The Masala Chai was outstanding and the staff were very friendly.,5,2026-10-29 04:19:17
+REV-00060,ORD-005849,CUST-10020,REST-004,Great value for money. Generous portions and the Gajar Halwa was perfect.,4,2026-10-30 00:18:10
+REV-00061,ORD-005968,CUST-10245,REST-001,Loved the Garlic Naan. Full of flavour and arrived hot. Will order again!,4,2026-11-03 00:11:43
+REV-00062,ORD-005997,CUST-10163,REST-002,The Tandoori Chicken (half) was outstanding and the staff were very friendly.,5,2026-11-03 09:43:08
+REV-00063,ORD-006055,CUST-10199,REST-005,Quick delivery and the Idli Sambar (3 pcs) tasted just like home.,5,2026-11-05 19:47:31
+REV-00064,ORD-006198,CUST-10169,REST-005,Very small portion of Mutton Biryani for the price. Not worth it.,1,2026-11-08 12:58:04
+REV-00065,ORD-006345,CUST-10327,REST-003,Great value for money. Generous portions and the Jeera Rice was perfect.,4,2026-11-11 17:09:58
+REV-00066,ORD-006419,CUST-10191,REST-005,Quick delivery and the Malabar Parotta tasted just like home.,4,2026-11-12 11:40:11
+REV-00067,ORD-006617,CUST-10055,REST-005,Great value for money. Generous portions and the Seekh Kebab was perfect.,5,2026-11-16 16:44:51
+REV-00068,ORD-006700,CUST-10362,REST-002,Order was wrong and the Paneer Tikka was missing. Delivery guy was rude.,1,2026-11-19 07:42:40
+REV-00069,ORD-006862,CUST-10345,REST-005,Quick delivery and the Mango Lassi tasted just like home.,4,2026-11-22 14:47:18
+REV-00070,ORD-006872,CUST-10412,REST-002,The Vegetable Kurma was too oily and tasted stale. Disappointed.,2,2026-11-21 23:47:50
+REV-00071,ORD-006917,CUST-10132,REST-004,Very small portion of Idli Sambar (3 pcs) for the price. Not worth it.,2,2026-11-23 03:31:15
+REV-00072,ORD-007037,CUST-10436,REST-005,The Onion Bhaji was outstanding and the staff were very friendly.,5,2026-11-26 11:23:58
+REV-00073,ORD-007039,CUST-10380,REST-005,Overpriced. The Malabar Parotta was bland and the portion was tiny.,2,2026-11-25 09:41:30
+REV-00074,ORD-007158,CUST-10225,REST-005,Delivery took a while but the Fresh Lime Soda was fine.,3,2026-11-29 06:06:31
+REV-00075,ORD-007196,CUST-10388,REST-002,The Vegetable Biryani was too oily and tasted stale. Disappointed.,1,2026-11-28 23:29:09
+REV-00076,ORD-007623,CUST-10358,REST-002,Order was wrong and the Lamb Rogan Josh was missing. Delivery guy was rude.,2,2026-12-10 15:49:39
+REV-00077,ORD-007720,CUST-10472,REST-005,The Dal Makhani arrived cold and the delivery was over an hour late.,2,2026-12-12 05:30:47
+REV-00078,ORD-007887,CUST-10310,REST-003,Loved the Chicken 65. Full of flavour and arrived hot. Will order again!,4,2026-12-16 11:54:41
