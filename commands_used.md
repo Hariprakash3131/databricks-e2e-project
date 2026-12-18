@@ -16,3 +16,13 @@
 - Policies: producer-send-policy (Send), databricks-read-policy (Listen)
 - python 00_synthetic_data\eventhub_producer.py --dry-run --max-orders 3
 - python 00_synthetic_data\eventhub_producer.py --max-orders 10
+
+## Milestone 1C
+- Azure SQL: server sqlserver-ops-xx, database restaurantops (General Purpose serverless, 1 vCore, auto-pause 1 h)
+- Networking: public endpoint, client IP added, Azure services allowed
+- python 00_synthetic_data\run_sql.py <file.sql>   # runs each .sql file below
+- sql/01_create_tables.sql
+- python 00_synthetic_data\load_csvs.py
+- sql/00_lakeflow_utility_script.sql (official Databricks utility script, v1.7)
+- sql/02_enable_ct_cdc.sql (CT 14 DAYS + CDC on 5 tables)
+- sql/03_checks.sql (--part A after load, --part B after CT/CDC)
